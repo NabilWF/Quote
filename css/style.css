@@ -1,0 +1,28 @@
+div {
+  text-align: center;
+}
+
+h1 {
+  font-size: 80px;
+  font-family: Impact;
+}
+
+p {
+  font-size: 35px;
+}
+
+button {
+  width: 250px;
+  height: 80px;
+  border-radius: 35px;
+  border: none;
+  background-color: rgb(148, 6, 204);
+  font-size: 20px;
+  transition: all 0.3s;
+  color: white;
+}
+
+button:hover {
+  background-color: rgb(107, 2, 148);
+  cursor: pointer;
+}
